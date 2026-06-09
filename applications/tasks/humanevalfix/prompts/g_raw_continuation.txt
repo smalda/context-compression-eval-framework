@@ -1,0 +1,1 @@
+Fix the buggy function and return only the corrected Python code inside a ```python code fence:

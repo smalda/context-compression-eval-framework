@@ -1,0 +1,7 @@
+<|begin_of_text|><|start_header_id|>user<|end_header_id|>
+
+Fix the buggy Python function below. Return only the corrected function inside a ```python code fence.
+
+<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+```python

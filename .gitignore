@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large model files
+*.bin
+*.pt
+*.safetensors
+*.ckpt
+
+# Compiled / cached
+*.so
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Checkpoints (download via download_checkpoint.py or train)
+checkpoints/original/
+checkpoints/cleanval/
+
+# Large data artifacts (re-derivable via data_prep scripts)
+data/runbugrun_python/train_50k.parquet
+data/multilingual_humanevalfix/
+data/fineweb_prose/

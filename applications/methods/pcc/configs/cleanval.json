@@ -1,0 +1,19 @@
+{
+  "_comment": "Clean-val Stage-2 SFT procedure. Validation split is problem-id-disjoint (iid_on=['problem_id']). Resumed from checkpoint-700. Best checkpoint: step 2900 (18.3% on HumanEvalFix Python). Only difference from original: validation_iid_on, save_total_limit, and resume_from_checkpoint.",
+  "stage1_checkpoint": "BroAlanTaps/Stage1-PCC-Lite-4x",
+  "learning_rate": 5e-5,
+  "num_epochs": 1,
+  "batch_size": 8,
+  "warmup_steps": 200,
+  "save_steps": 100,
+  "save_total_limit": 3,
+  "eval_steps": 100,
+  "callback_eval_steps": 500,
+  "compression_rate": 4,
+  "segment_length": 256,
+  "embed_len": 64,
+  "validation_iid_on": ["problem_id"],
+  "resume_from_checkpoint": "checkpoints/original/checkpoint-700",
+  "best_checkpoint_step": 2900,
+  "best_humanevalfix_pass_1": 0.183
+}

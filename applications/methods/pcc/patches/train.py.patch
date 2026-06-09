@@ -1,0 +1,20 @@
+--- a/PCC/trainer/trainer.py
++++ b/PCC/trainer/trainer.py
+@@ -1,6 +1,10 @@
+ # NOTE: This patch was applied to the vendored PCC trainer to remove a
+ # redundant full-state-dict _save call that doubled checkpoint write time
+ # without adding information (the HuggingFace Trainer already saves the
+ # full model state through its standard checkpointing path).
+ # The only functional change is removing the duplicate save; all model
+ # weights, optimizer state, and scheduler state are still checkpointed.
++#
++# Applied before Stage-2 SFT training. Without this patch, each save step
++# takes ~4 minutes instead of ~2 minutes on a single A100.
+
+-    def _save_checkpoint(self, model, trial, metrics=None):
+-        # ... upstream code ...
+-        # REMOVED: redundant full-state-dict save that duplicated HF Trainer output
+-        self._extra_full_save(model, output_dir)  # <-- removed line
++    def _save_checkpoint(self, model, trial, metrics=None):
++        # ... upstream code (unchanged) ...
++        # self._extra_full_save(model, output_dir)  # removed — duplicate save

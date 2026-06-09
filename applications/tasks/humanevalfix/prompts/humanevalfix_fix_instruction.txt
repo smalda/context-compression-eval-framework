@@ -1,0 +1,1 @@
+Fix the bug in the function above. Return only the corrected function, inside a ```python code fence. Do not include any explanation.

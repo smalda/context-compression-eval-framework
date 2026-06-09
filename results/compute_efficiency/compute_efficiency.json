@@ -1,0 +1,77 @@
+{
+  "results": [
+    {
+      "method": "uncompressed_mistral",
+      "n_measured": 18,
+      "latency_s": {
+        "mean": 3.3687203195359974,
+        "p50": 3.691253662109375,
+        "p95": 5.438746213912964
+      },
+      "throughput_tokens_per_s": 37.51836807464549,
+      "peak_vram_gb": 13.559301376342773,
+      "input_tokens_before_mean": 194.55,
+      "input_tokens_after_mean": 194.55,
+      "compression_ratio_observed": 1.0
+    },
+    {
+      "method": "uncompressed_llama3",
+      "n_measured": 18,
+      "latency_s": {
+        "mean": 4.826771047380236,
+        "p50": 5.390317916870117,
+        "p95": 5.602890968322754
+      },
+      "throughput_tokens_per_s": 36.48631960836358,
+      "peak_vram_gb": 15.023191928863525,
+      "input_tokens_before_mean": 158.9,
+      "input_tokens_after_mean": 158.9,
+      "compression_ratio_observed": 1.0
+    },
+    {
+      "method": "truncation_llama3_4x",
+      "n_measured": 18,
+      "latency_s": {
+        "mean": 3.368978831503126,
+        "p50": 3.4382102489471436,
+        "p95": 5.385754585266113
+      },
+      "throughput_tokens_per_s": 37.23515365291723,
+      "peak_vram_gb": 14.996649265289307,
+      "input_tokens_before_mean": 136.2,
+      "input_tokens_after_mean": 58.0,
+      "compression_ratio_observed": 2.348275862068965
+    },
+    {
+      "method": "pcc_zero_shot_4x",
+      "n_measured": 18,
+      "latency_s": {
+        "mean": 14.274050248993767,
+        "p50": 14.255139350891113,
+        "p95": 14.593339204788208
+      },
+      "throughput_tokens_per_s": 17.514300120782007,
+      "peak_vram_gb": 16.666828155517578,
+      "input_tokens_before_mean": 200.45,
+      "input_tokens_after_mean": 50.5,
+      "compression_ratio_observed": 3.9693069306930693
+    },
+    {
+      "method": "pcc_sft_4x",
+      "n_measured": 18,
+      "latency_s": {
+        "mean": 9.93945848941803,
+        "p50": 10.000864028930664,
+        "p95": 14.174324750900269
+      },
+      "throughput_tokens_per_s": 19.836761416789322,
+      "peak_vram_gb": 16.666828155517578,
+      "input_tokens_before_mean": 200.45,
+      "input_tokens_after_mean": 50.5,
+      "compression_ratio_observed": 3.9693069306930693
+    }
+  ],
+  "n_samples": 20,
+  "warmup": 2,
+  "max_new_tokens": 200
+}

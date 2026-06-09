@@ -1,0 +1,10 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+You are an expert Python programmer. Fix the buggy function and return only the corrected code.
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Fix this buggy Python function:
+
+<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+```python

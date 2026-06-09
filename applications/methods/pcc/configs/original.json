@@ -1,0 +1,18 @@
+{
+  "_comment": "Original Stage-2 SFT procedure. Validation split is row-shuffled (iid_on=[]). Best checkpoint: step 3100 (15.2% on HumanEvalFix Python).",
+  "stage1_checkpoint": "BroAlanTaps/Stage1-PCC-Lite-4x",
+  "learning_rate": 5e-5,
+  "num_epochs": 1,
+  "batch_size": 8,
+  "warmup_steps": 200,
+  "save_steps": 100,
+  "save_total_limit": 10,
+  "eval_steps": 100,
+  "callback_eval_steps": 500,
+  "compression_rate": 4,
+  "segment_length": 256,
+  "embed_len": 64,
+  "validation_iid_on": [],
+  "best_checkpoint_step": 3100,
+  "best_humanevalfix_pass_1": 0.152
+}
